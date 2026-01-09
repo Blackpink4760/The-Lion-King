@@ -1,0 +1,58 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000;
+    color: #f0c674;
+    background-color: #eeb440;
+    text-align: center;
+    background-image: url(Wireframe\ -\ 2.png);
+    background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+    padding: 60px;
+    margin: 0px;
+    text-align: left;
+
+}
+
+.content-overlay {
+    max-width: 100px;
+    line-height: 1.6;
+}
+
+
+.description {
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+.site-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #491212;
+    z-index: 100;
+    padding: 8px 20px;
+    box-sizing: border-box;
+}
+.logoimg {
+max-height: 40;
+width: auto;
+}
+
+.header-content {
+    display: flex;
+    align-items: center; /* Align top of logo and text */
+    justify-content: flex-start; /* Move everything to the left */
+    gap: 10px; /* Space between logo and text */
+}
+
+.header-text .description {
+    font-size: 1.3rem; 
+    margin: 5px 0 0 0;
+    font-weight: 00;
+    color: #d4a953;
+}

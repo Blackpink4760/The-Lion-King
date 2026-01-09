@@ -1,0 +1,112 @@
+.site-header {
+  width: 100%;
+  height: 60px;
+  background-color: #491212;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding-right: 10px;
+}
+.hamburger {
+  margin-right: 20px; 
+}
+
+
+.hamburger summary {
+  list-style: none;
+  cursor: pointer;
+  width: 35px;
+  height: 25px;
+  position: relative;
+}
+
+/* Hide default marker */
+.hamburger summary::-webkit-details-marker {
+  display: none;
+}
+
+.hamburger summary::before,
+.hamburger summary::after,
+.hamburger summary span {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: white;
+  left: 0;
+  transition: 0.3s ease;
+}
+
+.hamburger summary::before {
+  top: 0;
+}
+
+.hamburger summary::after {
+  bottom: 0;
+}
+
+.hamburger summary span {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hamburger summary {
+  display: flex;
+  align-items: center;
+}
+
+.hamburger summary span {
+  display: block;
+}
+
+.menu {
+  position: absolute;
+  top: 140%;
+  right: 0;
+
+  background-color: #491212;
+  border-radius: 6px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  overflow: hidden;
+}
+
+.menu a {
+  padding: 14px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.menu a:hover {
+  background-color: #6b1a1a;
+}
+
+.menu a:last-child {
+  border-bottom: none;
+}
+
+.hamburger[open] summary::before {
+  transform: rotate(45deg);
+  top: 50%;
+}
+
+.hamburger[open] summary::after {
+  transform: rotate(-45deg);
+  bottom: auto;
+  top: 50%;
+}
+
+.hamburger[open] summary span {
+  opacity: 0;
+}
